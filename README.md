@@ -4,7 +4,7 @@
 
 ## 在线访问
 
-https://allen334477.github.io/g-consumption-watch/
+https://grabauskasjaney431-web.github.io/g-consumption-watch/
 
 ## 本地查看
 
